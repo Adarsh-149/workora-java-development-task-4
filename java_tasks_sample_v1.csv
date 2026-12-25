@@ -1,0 +1,18 @@
+id,title,due_date,priority,status
+1,Revise Java collections,2026-12-10,HIGH,PENDING
+2,Submit lab record,2026-12-11,HIGH,DONE
+3,Read chapter 4 of the DBMS notes,2026-12-12,MEDIUM,PENDING
+4,Fix the login bug in the mini project,2026-12-12,HIGH,PENDING
+13,Prepare viva notes,2026-12-21,HIGH
+5,Pay the hostel mess bill,2026-12-13,MEDIUM,DONE
+6,Practise 5 coding problems,2026-12-14,LOW,PENDING
+7,Prepare slides for the seminar,2026-12-15,HIGH,PENDING
+14,Book the seminar hall,2026-13-05,MEDIUM,PENDING
+8,Return library books,2026-12-16,LOW,DONE
+9,Update the project README,2026-12-17,MEDIUM,PENDING
+
+10,Back up assignment files,2026-12-18,LOW,PENDING
+11,Write unit tests for TaskManager,2026-12-19,HIGH,PENDING
+12,Call the training office,2026-12-20,MEDIUM,DONE
+abc,Buy notebooks,2026-12-22,LOW,PENDING
+16,Clean the desk,2026-12-23,URGENT,PENDING

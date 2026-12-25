@@ -1,0 +1,19 @@
+# Compiled Java files
+out/
+*.class
+
+# JUnit library (download separately)
+lib/
+
+# Runtime task data
+tasks.csv
+
+# Check program temporary files
+check-temp-*
+
+# Editor and system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
