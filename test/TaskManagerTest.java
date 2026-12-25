@@ -99,9 +99,4 @@ class TaskManagerTest {
         assertTrue(list.find(1) != null);
         assertTrue(list.find(2) == null);
     }
-
-    // TODO 8: write at least three more tests, each a method with @Test above it, like the ones above. Test
-    // what can go wrong: a date that is not real (2026-13-05) or an unknown priority in parse, an empty title
-    // in add, a number that is not on the list in complete or delete, and delete with the number of a task
-    // that is not first on the list.
 }
